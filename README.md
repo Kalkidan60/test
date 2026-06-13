@@ -62,17 +62,6 @@ Business Rules
 •	Admins have full control over evaluation criteria.
 •	Historical data must be archived for compliance and trend analysis.
 
-Contributors
-
-Name                                                 ID  
-------------------------------------------------  
-1. HENOK ASSEFA ABAKO         -------------------- 2391/16  
-2. HIWOT MELESE ABATE         -------------------- 2452/16  
-3. IMRAN ERDADO KOTMENA       -------------------- 2483/16  
-4. KALKIDAN SHIFERAW AYELE    -------------------- 2549/16  
-5. KALKIDAN TAYE ALEMAYEHU    -------------------- 2552/16  
-6. KALKIDAN WUDINEH WORKU     -------------------- 0501/15  
-7. KENENI TEHA AHMED          -------------------- 2582/16  
 
 Contact
-For any inquiries, please reach out to the project maintainers at [kalkidanshiferaw34@gmail.com].
+For any inquiries, please reach out to the project maintainers at [kalkidanwudineh626@gmail.com]
